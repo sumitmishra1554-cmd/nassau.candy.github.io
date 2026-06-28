@@ -1,19 +1,20 @@
 # nassau.candy.github.io
-Factory Reallocation & Shipping Optimization Recommendation System
-Nassau Candy Distributor | Internship Project at Unified Mentor Pvt. Ltd.
-Project Overview
+# Factory Reallocation & Shipping Optimization Recommendation System
+# Nassau Candy Distributor | Internship Project at Unified Mentor Pvt. Ltd.
+# Project Overview
 This project focuses on developing a data-driven factory reallocation and shipping optimization recommendation system for Nassau Candy Distributor. The objective of the project is to improve shipping efficiency, reduce delivery lead times, and support intelligent operational decision-making using business intelligence and optimization analytics.
 
 The project was completed using Microsoft Excel and Microsoft Power BI as part of my internship at Unified Mentor Pvt. Ltd..
 
-Business Problem
+# Business Problem
 Nassau Candy Distributor currently uses static factory-product assignment strategies and legacy operational rules for shipping and distribution management. This creates several operational inefficiencies such as:
 
-Suboptimal shipping distances
-High delivery lead times
-Regional shipping bottlenecks
-Uneven factory workload distribution
-Profit margin erosion due to logistics inefficiencies
+.Suboptimal shipping distances
+.High delivery lead times
+.Regional shipping bottlenecks
+.Uneven factory workload distribution
+.Profit margin erosion due to logistics inefficiencies
+
 The organization lacked a centralized system capable of:
 
 Simulating factory reassignment scenarios
@@ -32,7 +33,7 @@ Maintain profit stability
 Support operational planning
 Build an interactive optimization dashboard
 Dataset Description
-The dataset contains order-level operational and logistics information including:
+# The dataset contains order-level operational and logistics information including:
 
 Order ID
 Order Date
@@ -45,7 +46,7 @@ Units
 Gross Profit
 Cost
 Factory Mapping Information
-Additional datasets:
+# Additional datasets:
 
 Factory Coordinates
 Product–Factory Correlation Tables
