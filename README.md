@@ -133,7 +133,7 @@ Research Paper
 Executive Summary
 Optimization Recommendations
 Scenario Analysis Framework
-Learning Outcomes
+Learning outcomes 
 Through this project, I strengthened my skills in:
 
 Data Analytics
@@ -166,8 +166,4 @@ Deployments
 Packages
 No packages published
 Contributors
-1
-@rsakshi826
-rsakshi826 Sakshi Rajpoot
-Footer
 
