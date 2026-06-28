@@ -21,13 +21,15 @@ Simulating factory reassignment scenarios
 Comparing operational performance across factories
 Measuring the impact of reassignment before implementation
 Generating optimized recommendations at scale
-Project Objectives
-Primary Objectives
+# Project Objectives
+
+# Primary Objectives
 Analyze shipping performance across factories and regions
 Identify slow and inefficient shipping routes
 Simulate alternative factory reassignment scenarios
 Recommend optimized factory-product allocations
-Secondary Objectives
+#Secondary Objectives
+
 Improve shipping lead times
 Maintain profit stability
 Support operational planning
@@ -119,7 +121,8 @@ Optimize shipping mode usage
 Implement region-specific allocation strategies
 Continuously monitor route performance using Power BI dashboards
 Business Impact
-This project demonstrates how business intelligence and optimization analytics can improve:
+
+# This project demonstrates how business intelligence and optimization analytics can improve:
 
 Shipping efficiency
 Operational visibility
